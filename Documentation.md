@@ -10,3 +10,8 @@ npm i mrspider -S
 
 ## creating a new spider
 `var spider = new Spider()`
+
+
+## Adding levels
+Tell spider what to do when at certain pages. What is in action and where is decided by pattern.
+spider.add
