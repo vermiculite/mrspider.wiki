@@ -37,5 +37,5 @@ spider.addErrorHandler(function (webpage) {
     console.log('error loading %s', webpage.url);
 })
 ```
-
+## Chaining
 This spider is returned so that the calls are chainable.
