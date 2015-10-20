@@ -29,6 +29,8 @@ The action is a function that will be called with a webpage object.
 `webpage.dom` gives you access to a jquery like object (currently [cheerio](https://github.com/cheeriojs/cheerio)).
 `webpage.url` gives the url loaded.
 
+## Adding error handlers
+If there is an error loading loading a page you can hook in custom logic by adding error handlers. It will be passed the webpage object that failed to load.
 
 ```js
 spider.addErrorHandler(function (webpage) {
