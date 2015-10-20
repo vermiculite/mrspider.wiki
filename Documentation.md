@@ -37,5 +37,12 @@ spider.addErrorHandler(function (webpage) {
     console.log('error loading %s', webpage.url);
 })
 ```
+
+##Start the spider
+Once the spider is configured call start to start the crawl.
+```js
+spider.start();
+```
+
 ## Chaining
 This spider is returned so that the calls are chainable.
