@@ -20,13 +20,13 @@ spider.addLevel({
     action: function(webpage) {
         // what to do.
         webpage.url; // the url of the page being scraped.
-        var $ = webpage.dom; // Jquery like object giving access to dom of page being scraped.
+        var $ = webpage.$(); // Jquery like object giving access to dom of page being scraped.
     }
 })
 ```
 The pattern is used to decide which pages this action will be run on.
 The action is a function that will be called with a webpage object.
-`webpage.dom` gives you access to a jquery like object (currently [cheerio](https://github.com/cheeriojs/cheerio)).
+`webpage.$()` gives you access to a jquery like object (currently [cheerio](https://github.com/cheeriojs/cheerio)).
 `webpage.url` gives the url loaded.
 
 ## Adding error handlers
